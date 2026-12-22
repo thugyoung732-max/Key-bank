@@ -66,7 +66,7 @@ function appOrigin(): string {
  */
 export function generateMetadata(): Metadata {
   const origin = appOrigin();
-  const cardImage = `${origin}/api/og`;
+  const cardImage = `${origin}/key-bank-social.svg`;
 
   return {
     metadataBase: new URL(origin),
@@ -101,8 +101,8 @@ export function generateMetadata(): Metadata {
     // home-screen icon are all the branded mark.
     icons: {
       icon: [
-        { url: "/icon.svg", type: "image/svg+xml" },
-        { url: "/favicon.ico", sizes: "48x48", type: "image/x-icon" },
+        { url: "/key-bank-icon.svg", type: "image/svg+xml" },
+        { url: "/key-bank-icon.svg", type: "image/svg+xml" },
       ],
       apple: [{ url: "/apple-icon", sizes: "180x180", type: "image/png" }],
     },
@@ -113,8 +113,8 @@ export function generateMetadata(): Metadata {
 /** Colours the mobile browser chrome to match the brand in each theme. */
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f4f7fb" },
-    { media: "(prefers-color-scheme: dark)", color: "#0b1d35" },
+    { media: "(prefers-color-scheme: light)", color: "#fff7f7" },
+    { media: "(prefers-color-scheme: dark)", color: "#b9000b" },
   ],
 };
 
