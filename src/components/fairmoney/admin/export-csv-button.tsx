@@ -135,7 +135,7 @@ export function ExportCsvButton(
     const url = URL.createObjectURL(blob);
     const anchor = document.createElement("a");
     anchor.href = url;
-    anchor.download = `instant-payment-audit-${props.scope}-${stamp}.csv`;
+    anchor.download = `key-bank-audit-${props.scope}-${stamp}.csv`;
     document.body.appendChild(anchor);
     anchor.click();
     anchor.remove();
