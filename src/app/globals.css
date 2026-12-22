@@ -40,11 +40,11 @@
 
   /* Brand shorthands. --fm-sand follows the theme; --fm-ink stays dark by
      design because it is used for contrast panels in both themes. */
-  --fm-ink: #0b1d35;
+  --fm-ink: #081a35;
   --fm-ink-soft: #132e4d;
   --fm-green: #168f9a;
-  --fm-green-bright: #36d6cf;
-  --fm-lime: #f5c76b;
+  --fm-green-bright: #4d8cff;
+  --fm-lime: #e7bd63;
   --fm-sand: #f4f6fa;
   --fm-line: #dce3ed;
 }
