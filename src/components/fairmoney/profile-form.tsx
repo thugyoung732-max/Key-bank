@@ -197,7 +197,7 @@ export function ProfileForm({
               />
             </div>
             <p className="mt-3 text-[12.5px] leading-relaxed text-muted-foreground">
-              3–20 letters, numbers or underscores. Handles stay unique across INSTANT PAYMENT, and
+              3–20 letters, numbers or underscores. Handles stay unique across KEY BANK, and
               any transfers you already received keep their history.
             </p>
           </div>
