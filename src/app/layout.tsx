@@ -28,10 +28,10 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const TAGLINE = "INSTANT PAYMENT — send, deposit and withdraw in one ledger";
+const TAGLINE = "KEY BANK — a smarter way to manage your money";
 const DESCRIPTION =
-  "INSTANT PAYMENT is a digital wallet: send money to any @handle, add funds with a deposit code, request payouts with a clearly stated flat fee, and track every movement in one ledger.";
-const ALT_TEXT = "INSTANT PAYMENT — a digital wallet with one ledger for every movement";
+  "KEY BANK is a digital wallet: send money to any @handle, add funds with a deposit code, request payouts with a clearly stated flat fee, and track every movement in one ledger.";
+const ALT_TEXT = "KEY BANK — a digital wallet with one ledger for every movement";
 
 /**
  * Absolute origin behind the icon and link-preview images.
@@ -70,7 +70,7 @@ export function generateMetadata(): Metadata {
 
   return {
     metadataBase: new URL(origin),
-    applicationName: "INSTANT PAYMENT",
+    applicationName: "KEY BANK",
     title: TAGLINE,
     description: DESCRIPTION,
     keywords: [
@@ -83,7 +83,7 @@ export function generateMetadata(): Metadata {
     ],
     openGraph: {
       type: "website",
-      siteName: "INSTANT PAYMENT",
+      siteName: "KEY BANK",
       title: TAGLINE,
       description: DESCRIPTION,
       url: origin,
@@ -113,8 +113,8 @@ export function generateMetadata(): Metadata {
 /** Colours the mobile browser chrome to match the brand in each theme. */
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f7f5f1" },
-    { media: "(prefers-color-scheme: dark)", color: "#071814" },
+    { media: "(prefers-color-scheme: light)", color: "#f4f7fb" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b1d35" },
   ],
 };
 
