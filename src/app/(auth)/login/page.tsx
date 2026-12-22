@@ -21,15 +21,7 @@ export default async function LoginPage() {
         Use your email or your @handle to sign in.
       </p>
 
-      {supabaseConfigured() ? (
-        <p className="fm-notice mt-5 border border-border bg-white/70 text-muted-foreground">
-          Sandbox credentials — operations console:{" "}
-          <span className="fm-numeric font-mono text-foreground">@ada</span> ·{" "}
-          <span className="fm-numeric font-mono text-foreground">sandbox123</span>. Other test
-          profiles (@mira, @zoe, @adaeze…) use the same password once{" "}
-          <span className="font-mono">supabase/seed.sql</span> has been run.
-        </p>
-      ) : (
+      {!supabaseConfigured() ? (
         <p className="fm-notice mt-5 border border-amber-500/25 bg-amber-50/80 text-amber-900">
           Supabase is not configured yet. Add{" "}
           <span className="font-mono">NEXT_PUBLIC_SUPABASE_URL</span> and{" "}
@@ -37,7 +29,7 @@ export default async function LoginPage() {
           <span className="font-mono">.env</span>, then run{" "}
           <span className="font-mono">supabase/schema.sql</span>.
         </p>
-      )}
+      ) : null}
 
       <div className="mt-7">
         <AuthForm mode="login" />
