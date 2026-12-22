@@ -165,7 +165,7 @@ export default async function ProfilePage() {
       <section className="fm-card px-6 py-6">
         <h2 className="font-display text-[16px] font-semibold text-foreground">Appearance</h2>
         <p className="mt-2 text-[13px] leading-relaxed text-muted-foreground">
-          Choose how INSTANT PAYMENT looks on this device.
+          Choose how KEY BANK looks on this device.
         </p>
         <div className="mt-5">
           <ThemeToggle />
@@ -176,7 +176,7 @@ export default async function ProfilePage() {
 
       <p className="flex items-center justify-center gap-2.5 px-3 pb-2 text-center text-[12px] leading-relaxed text-muted-foreground">
         <Wallet className="h-3.5 w-3.5" />
-        INSTANT PAYMENT · accounts, balances and payouts are managed by our team
+        KEY BANK · accounts, balances and payouts are managed by our team
       </p>
     </div>
   );
