@@ -2,76 +2,86 @@
 
 @plugin "tailwindcss-animate";
 
+/* Key Bank design system: one gold accent, warm paper surface, ink type. */
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  /* KEY BANK palette — crisp white surfaces and the signature red key. */
-  --background: 0 0% 99%;
-  --foreground: 0 0% 12%;
+  /* Key Bank palette — warm paper surface, gold as the single brand accent and
+     near-black ink for type and contrast panels.
+     Gold is applied at full strength where it FILLS something (buttons, active
+     pills, highlights), and in a deeper read-safe step (#8a6400) where it is
+     used as type on paper, so every label keeps a strong contrast ratio. */
+  --background: 48 100% 98%; /* #FFFDF5 */
+  --foreground: 0 0% 9%; /* #171717 */
   --card: 0 0% 100%;
-  --card-foreground: 168 42% 7%;
+  --card-foreground: 0 0% 9%;
   --popover: 0 0% 100%;
-  --popover-foreground: 168 42% 7%;
-  --primary: 356 72% 43%;
-  --primary-foreground: 0 0% 100%;
-  --secondary: 0 0% 95%;
-  --secondary-foreground: 0 0% 15%;
-  --muted: 0 0% 96%;
-  --muted-foreground: 0 0% 42%;
-  --accent: 356 65% 97%;
-  --accent-foreground: 0 0% 15%;
+  --popover-foreground: 0 0% 9%;
+  --primary: 47 92% 53%; /* #F5C518 */
+  --primary-foreground: 0 0% 9%; /* dark type sits on gold */
+  --secondary: 46 52% 93%; /* warm sand surface, tint of #EAB308 */
+  --secondary-foreground: 0 0% 9%;
+  --muted: 46 45% 95%;
+  --muted-foreground: 0 0% 35%;
+  --accent: 47 95% 90%; /* pale gold tint */
+  --accent-foreground: 38 92% 19%; /* deep gold type on the tint */
   --destructive: 356 68% 48%;
   --destructive-foreground: 0 0% 100%;
-  --border: 0 0% 88%;
-  --input: 0 0% 88%;
-  --ring: 356 72% 43%;
+  --border: 0 0% 90%; /* #E5E5E5 */
+  --input: 0 0% 90%;
+  --ring: 45 93% 47%; /* #EAB308 */
   --radius: 0.9rem;
 
-  --chart-1: 356 72% 43%;
-  --chart-2: 42 72% 58%;
-  --chart-3: 198 68% 42%;
-  --chart-4: 32 84% 55%;
+  --chart-1: 45 93% 47%;
+  --chart-2: 47 92% 53%;
+  --chart-3: 32 84% 55%;
+  --chart-4: 196 62% 38%;
   --chart-5: 356 68% 52%;
 
-  /* Type roles (self-hosted via next/font). */
-  --font-display: var(--font-space), "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
-  --font-body: var(--font-inter), "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  /* Type roles (system stacks — Google Fonts download is unavailable in this
+     environment, so these fall back to the platform fonts). */
+  --font-display: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
 
-  /* Brand shorthands. --fm-sand follows the theme; --fm-ink stays dark by
-     design because it is used for contrast panels in both themes. */
-  --fm-ink: #7f1d1d;
-  --fm-ink-soft: #b4232c;
-  --fm-green: #c62828;
-  --fm-green-bright: #df3944;
-  --fm-lime: #fdebec;
-  --fm-sand: #fffafa;
-  --fm-line: #f1dfe0;
+  /* Brand shorthands. --fm-sand follows the theme; --fm-ink stays a near-black
+     neutral by design because it is used for contrast panels in both themes.
+     --fm-gold is the read-safe gold for type, --fm-gold-bright is the required
+     #EAB308 secondary, --fm-gold-fill is the #F5C518 primary fill. */
+  --fm-ink: #171717;
+  --fm-ink-soft: #2b2b2b;
+  --fm-gold: #8a6400;
+  --fm-gold-bright: #eab308;
+  --fm-gold-fill: #f5c518;
+  --fm-sand: #fffdf5;
+  --fm-line: #e5e5e5;
 }
 
 .dark {
-  --background: 220 45% 6%;
-  --foreground: 216 25% 96%;
-  --card: 220 38% 10%;
-  --card-foreground: 216 25% 96%;
-  --popover: 220 38% 11%;
-  --popover-foreground: 216 25% 96%;
-  --primary: 356 72% 52%;
-  --primary-foreground: 220 45% 7%;
-  --secondary: 220 25% 17%;
-  --secondary-foreground: 216 25% 96%;
-  --muted: 220 25% 16%;
-  --muted-foreground: 216 12% 68%;
-  --accent: 356 38% 18%;
-  --accent-foreground: 42 75% 82%;
+  --background: 0 0% 7%;
+  --foreground: 48 33% 96%;
+  --card: 0 0% 10%;
+  --card-foreground: 48 33% 96%;
+  --popover: 0 0% 11%;
+  --popover-foreground: 48 33% 96%;
+  --primary: 47 92% 55%; /* #F5C518 */
+  --primary-foreground: 0 0% 8%;
+  --secondary: 45 9% 16%;
+  --secondary-foreground: 48 33% 96%;
+  --muted: 45 8% 16%;
+  --muted-foreground: 45 12% 70%;
+  --accent: 45 32% 18%;
+  --accent-foreground: 47 95% 88%;
   --destructive: 356 62% 46%;
   --destructive-foreground: 0 0% 100%;
-  --border: 356 22% 25%;
-  --input: 356 22% 25%;
-  --ring: 356 72% 52%;
+  --border: 45 8% 20%;
+  --input: 45 8% 20%;
+  --ring: 47 92% 55%;
 
-  --fm-sand: #1f1113;
-  --fm-line: #482b2e;
+  --fm-sand: #121110;
+  --fm-line: #2b2926;
+  /* On ink surfaces the bright gold is the readable step. */
+  --fm-gold: #f5c518;
 }
 
 @theme inline {
@@ -101,11 +111,16 @@
   --color-chart-5: hsl(var(--chart-5));
   --color-fm-ink: var(--fm-ink);
   --color-fm-ink-soft: var(--fm-ink-soft);
-  --color-fm-green: var(--fm-green);
-  --color-fm-green-bright: var(--fm-green-bright);
-  --color-fm-lime: var(--fm-lime);
+  --color-fm-gold: var(--fm-gold);
+  --color-fm-gold-bright: var(--fm-gold-bright);
+  --color-fm-gold-fill: var(--fm-gold-fill);
   --color-fm-sand: var(--fm-sand);
   --color-fm-line: var(--fm-line);
+  /* Legacy aliases: the previous palette's class names now resolve to the gold
+     scale, so older markup renders the new brand instead of the old one. */
+  --color-fm-green: var(--fm-gold);
+  --color-fm-green-bright: var(--fm-gold-bright);
+  --color-fm-lime: var(--fm-gold-fill);
   --font-sans: var(--font-body);
   --font-display: var(--font-display);
   --font-mono: var(--font-mono);
@@ -135,7 +150,8 @@
   }
   /* Native controls follow the active theme. */
   ::selection {
-    background: color-mix(in oklab, var(--fm-green) 30%, transparent);
+    background: color-mix(in oklab, var(--fm-gold-fill) 45%, transparent);
+    color: #171717;
   }
 }
 
@@ -149,17 +165,17 @@
     background: hsl(var(--card));
     border: 1px solid hsl(var(--border));
     border-radius: 28px;
-    box-shadow: 0 22px 48px -42px rgba(24, 16, 17, 0.10);
+    box-shadow: 0 22px 48px -42px rgba(23, 23, 23, 0.55);
   }
 
-  /* Contrast panel: deliberately dark in every theme. */
+  /* Contrast panel: deliberately dark in every theme, lit by a gold wash. */
   .fm-card-ink {
     background: var(--fm-ink);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
   }
   .dark .fm-card-ink {
-    background: #071525;
-    border-color: rgba(255, 255, 255, 0.12);
+    background: #0b0b0b;
+    border-color: rgba(255, 255, 255, 0.14);
   }
 
   .fm-label {
@@ -225,20 +241,28 @@
     cursor: not-allowed;
     box-shadow: none;
   }
+  /* Primary action: the flat #F5C518 fill with ink type — the strongest
+     contrast pair in this palette, so CTAs never need white-on-yellow. */
   .fm-btn-primary {
-    background: var(--fm-ink);
-    color: #ffffff;
+    background: var(--fm-gold-fill);
+    color: #171717;
   }
   .fm-btn-primary:not(:disabled):hover {
-    box-shadow: 0 20px 38px -22px rgba(24, 16, 17, 0.18);
+    background: var(--fm-gold-bright);
+    box-shadow: 0 20px 38px -22px rgba(138, 100, 0, 0.5);
   }
   .dark .fm-btn-primary {
-    background: hsl(var(--primary));
-    color: hsl(var(--primary-foreground));
+    background: var(--fm-gold-fill);
+    color: #171717;
   }
+  /* Secondary action: the deeper #EAB308 step with the same ink type, so the
+     hierarchy reads as two strengths of one brand colour. */
   .fm-btn-accent {
-    background: var(--fm-lime);
-    color: var(--fm-ink);
+    background: var(--fm-gold-bright);
+    color: #171717;
+  }
+  .fm-btn-accent:not(:disabled):hover {
+    background: var(--fm-gold-fill);
   }
   .fm-btn-ghost {
     border: 1px solid hsl(var(--border));
@@ -285,12 +309,12 @@
     line-height: 1.55;
   }
 
-  /* Active tab pill in the bottom navigation. */
+  /* Active tab pill in the bottom navigation — gold with ink type. */
   .fm-nav-pill {
-    background: var(--fm-ink);
+    background: var(--fm-gold-fill);
   }
   .dark .fm-nav-pill {
-    background: var(--fm-green);
+    background: var(--fm-gold-fill);
   }
 
 
@@ -349,13 +373,15 @@
     color: #fbbf24;
   }
   .dark .bg-emerald-50,
-  .dark .bg-emerald-50\/70 {
-    background-color: rgb(16 185 129 / 0.14);
+  .dark .bg-emerald-50\/70,
+  .dark .bg-emerald-50\/80 {
+    background-color: rgb(245 197 24 / 0.14);
   }
+  .dark .text-emerald-600,
   .dark .text-emerald-700,
   .dark .text-emerald-800,
   .dark .text-emerald-900 {
-    color: #6ee7b7;
+    color: #f5c518;
   }
   .dark .bg-destructive\/8,
   .dark .bg-destructive\/10 {
@@ -379,15 +405,15 @@
   /* Soft ambient light behind the app shell and hero. */
   .fm-ambient {
     background-image:
-      radial-gradient(60% 45% at 12% 8%, rgba(198, 40, 40, 0.08), transparent 70%),
-      radial-gradient(50% 40% at 92% 4%, rgba(244, 180, 180, 0.12), transparent 72%),
-      radial-gradient(70% 60% at 50% 108%, rgba(127, 29, 29, 0.06), transparent 70%);
+      radial-gradient(60% 45% at 12% 8%, rgba(245, 197, 24, 0.26), transparent 70%),
+      radial-gradient(50% 40% at 92% 4%, rgba(234, 179, 8, 0.16), transparent 72%),
+      radial-gradient(70% 60% at 50% 108%, rgba(245, 197, 24, 0.14), transparent 70%);
   }
   .dark .fm-ambient {
     background-image:
-      radial-gradient(60% 45% at 12% 8%, rgba(198, 40, 40, 0.12), transparent 70%),
-      radial-gradient(50% 40% at 92% 4%, rgba(244, 180, 180, 0.05), transparent 72%),
-      radial-gradient(70% 60% at 50% 108%, rgba(127, 29, 29, 0.10), transparent 70%);
+      radial-gradient(60% 45% at 12% 8%, rgba(245, 197, 24, 0.14), transparent 70%),
+      radial-gradient(50% 40% at 92% 4%, rgba(234, 179, 8, 0.09), transparent 72%),
+      radial-gradient(70% 60% at 50% 108%, rgba(245, 197, 24, 0.1), transparent 70%);
   }
 
   .fm-grain {
