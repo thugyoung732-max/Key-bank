@@ -6,30 +6,30 @@
 
 :root {
   /* KEY BANK palette — midnight navy, cool teal, and warm gold accents. */
-  --background: 44 24% 96%;
-  --foreground: 168 42% 7%;
+  --background: 216 30% 97%;
+  --foreground: 219 62% 12%;
   --card: 0 0% 100%;
   --card-foreground: 168 42% 7%;
   --popover: 0 0% 100%;
   --popover-foreground: 168 42% 7%;
-  --primary: 158 76% 27%;
-  --primary-foreground: 150 40% 98%;
-  --secondary: 45 18% 92%;
-  --secondary-foreground: 168 42% 9%;
-  --muted: 45 18% 93%;
-  --muted-foreground: 162 9% 40%;
-  --accent: 158 46% 93%;
-  --accent-foreground: 158 70% 18%;
+  --primary: 220 72% 48%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 216 24% 93%;
+  --secondary-foreground: 219 62% 14%;
+  --muted: 216 22% 94%;
+  --muted-foreground: 218 14% 43%;
+  --accent: 42 72% 92%;
+  --accent-foreground: 219 62% 14%;
   --destructive: 356 68% 48%;
   --destructive-foreground: 0 0% 100%;
-  --border: 45 15% 87%;
-  --input: 45 15% 87%;
-  --ring: 158 76% 27%;
+  --border: 216 18% 86%;
+  --input: 216 18% 86%;
+  --ring: 220 72% 48%;
   --radius: 0.9rem;
 
-  --chart-1: 158 76% 32%;
-  --chart-2: 74 78% 46%;
-  --chart-3: 196 62% 38%;
+  --chart-1: 220 72% 48%;
+  --chart-2: 42 72% 58%;
+  --chart-3: 198 68% 42%;
   --chart-4: 32 84% 55%;
   --chart-5: 356 68% 52%;
 
@@ -45,30 +45,30 @@
   --fm-green: #168f9a;
   --fm-green-bright: #36d6cf;
   --fm-lime: #f5c76b;
-  --fm-sand: #f7f5f0;
-  --fm-line: #e4e1d8;
+  --fm-sand: #f4f6fa;
+  --fm-line: #dce3ed;
 }
 
 .dark {
-  --background: 168 30% 6%;
-  --foreground: 45 24% 95%;
-  --card: 168 26% 9%;
-  --card-foreground: 45 24% 95%;
-  --popover: 168 26% 10%;
-  --popover-foreground: 45 24% 95%;
-  --primary: 158 68% 44%;
-  --primary-foreground: 168 40% 8%;
-  --secondary: 168 18% 15%;
-  --secondary-foreground: 45 24% 95%;
-  --muted: 168 16% 15%;
-  --muted-foreground: 150 10% 66%;
-  --accent: 162 30% 17%;
-  --accent-foreground: 150 40% 92%;
+  --background: 220 45% 6%;
+  --foreground: 216 25% 96%;
+  --card: 220 38% 10%;
+  --card-foreground: 216 25% 96%;
+  --popover: 220 38% 11%;
+  --popover-foreground: 216 25% 96%;
+  --primary: 220 78% 62%;
+  --primary-foreground: 220 45% 7%;
+  --secondary: 220 25% 17%;
+  --secondary-foreground: 216 25% 96%;
+  --muted: 220 25% 16%;
+  --muted-foreground: 216 12% 68%;
+  --accent: 42 38% 20%;
+  --accent-foreground: 42 75% 82%;
   --destructive: 356 62% 46%;
   --destructive-foreground: 0 0% 100%;
-  --border: 168 14% 18%;
-  --input: 168 14% 18%;
-  --ring: 158 68% 44%;
+  --border: 220 20% 22%;
+  --input: 220 20% 22%;
+  --ring: 220 78% 62%;
 
   --fm-sand: #0d1b2d;
   --fm-line: #213249;
