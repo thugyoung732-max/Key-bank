@@ -53,7 +53,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
           </div>
           <p className="mt-4 text-center text-[11px] text-muted-foreground">
             <Link href="/" className="hover:text-foreground hover:underline">
-              ← Back to the INSTANT PAYMENT overview
+              ← Back to the KEY BANK overview
             </Link>
           </p>
         </div>
