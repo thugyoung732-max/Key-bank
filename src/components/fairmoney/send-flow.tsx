@@ -190,7 +190,7 @@ export function SendFlow({ me, contacts, initialRecipient }: SendFlowProps) {
                 animate={{ opacity: 1 }}
                 className="px-1 text-[13px] leading-relaxed text-muted-foreground"
               >
-                Handles are unique on INSTANT PAYMENT. Type one to confirm the account before
+                Handles are unique on KEY BANK. Type one to confirm the account before
                 sending.
               </motion.p>
             )}
@@ -457,7 +457,7 @@ function LookupResult({ lookup }: { lookup: RecipientLookup }) {
 
   return (
     <Notice tone="danger" icon={<CircleAlert className="h-3.5 w-3.5" />}>
-      No @{lookup.username} found on INSTANT PAYMENT.
+      No @{lookup.username} found on KEY BANK.
     </Notice>
   );
 }
