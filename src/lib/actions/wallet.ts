@@ -112,6 +112,21 @@ export async function sendMoneyAction(input: {
   } = await supabase.auth.getUser();
   if (!user) return { ok: false, code: "UNAUTHENTICATED", message: UNAUTHENTICATED };
 
+  // Customer accounts cannot initiate outgoing transfers. Keep this check on
+  // the server so bypassing the disabled UI cannot enable sending.
+  const { data: callerProfile } = await supabase
+    .from("profiles")
+    .select("is_admin")
+    .eq("id", user.id)
+    .maybeSingle();
+  if (!callerProfile?.is_admin) {
+    return {
+      ok: false,
+      code: "SENDING_UNAVAILABLE",
+      message: "Sending is currently unavailable for customer accounts.",
+    };
+  }
+
   const { data, error } = await supabase.rpc("send_transfer", {
     p_recipient: normaliseUsername(input.recipientUsername ?? ""),
     p_amount_cents: Math.round(Number(input.amountCents)),
