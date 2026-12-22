@@ -96,7 +96,7 @@ export async function ogImageResponse(): Promise<ImageResponse> {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: "74px 84px",
-          background: `linear-gradient(140deg, #0d2620 0%, ${INK} 52%, #0a1f19 100%)`,
+          background: `linear-gradient(140deg, #10284a 0%, ${INK} 52%, #061326 100%)`,
           fontFamily: "Space Grotesk",
         }}
       >
@@ -108,16 +108,12 @@ export async function ogImageResponse(): Promise<ImageResponse> {
             right: 0,
             bottom: 0,
             display: "flex",
-            background: "radial-gradient(circle at 86% 10%, rgba(22,199,139,0.28), transparent 58%)",
+            background: "radial-gradient(circle at 86% 10%, rgba(77,140,255,0.25), transparent 58%)",
           }}
         />
 
         <div style={{ display: "flex", alignItems: "center", gap: 26 }}>
-          <div style={{ display: "flex", alignItems: "flex-end", gap: 7 }}>
-            <div style={{ display: "flex", width: 12, height: 24, borderRadius: 6, background: "#0f8a5f" }} />
-            <div style={{ display: "flex", width: 12, height: 38, borderRadius: 6, background: GREEN }} />
-            <div style={{ display: "flex", width: 12, height: 54, borderRadius: 6, background: LIME }} />
-          </div>
+          <div style={{ display: "flex", width: 58, height: 58, alignItems: "center", justifyContent: "center", borderRadius: 16, background: "#10284a", color: LIME, fontSize: 36, fontWeight: 700 }}>K</div>
           <div
             style={{
               display: "flex",
@@ -133,7 +129,7 @@ export async function ogImageResponse(): Promise<ImageResponse> {
 
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ display: "flex", fontSize: 19, fontWeight: 500, letterSpacing: 6, color: GREEN }}>
-            DIGITAL WALLET
+            MODERN DIGITAL BANKING
           </div>
           <div
             style={{
@@ -147,7 +143,7 @@ export async function ogImageResponse(): Promise<ImageResponse> {
               color: "#f4fbf7",
             }}
           >
-            Money that moves the moment you do.
+            Your money. Your pace. Your control.
           </div>
           <div
             style={{
@@ -175,11 +171,11 @@ export async function ogImageResponse(): Promise<ImageResponse> {
                 gap: 12,
                 padding: "15px 26px",
                 borderRadius: 999,
-                border: "1px solid rgba(22,199,139,0.34)",
+                border: "1px solid rgba(231,189,99,0.34)",
                 background: "rgba(255,255,255,0.05)",
                 fontSize: 21,
                 fontWeight: 500,
-                color: "#cdece0",
+                color: "#f5e7c5",
               }}
             >
               <div
