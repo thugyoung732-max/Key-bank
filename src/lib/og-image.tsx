@@ -96,7 +96,7 @@ export async function ogImageResponse(): Promise<ImageResponse> {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: "74px 84px",
-          background: `linear-gradient(140deg, #10284a 0%, ${INK} 52%, #061326 100%)`,
+          background: `linear-gradient(140deg, #fff7f7 0%, ${INK} 52%, #ffffff 100%)`,
           fontFamily: "Space Grotesk",
         }}
       >
@@ -108,19 +108,19 @@ export async function ogImageResponse(): Promise<ImageResponse> {
             right: 0,
             bottom: 0,
             display: "flex",
-            background: "radial-gradient(circle at 86% 10%, rgba(77,140,255,0.25), transparent 58%)",
+            background: "radial-gradient(circle at 86% 10%, rgba(227,6,19,0.08), transparent 58%)",
           }}
         />
 
         <div style={{ display: "flex", alignItems: "center", gap: 26 }}>
-          <div style={{ display: "flex", width: 58, height: 58, alignItems: "center", justifyContent: "center", borderRadius: 16, background: "#10284a", color: LIME, fontSize: 36, fontWeight: 700 }}>K</div>
+          <div style={{ display: "flex", width: 58, height: 58, alignItems: "center", justifyContent: "center", borderRadius: 16, background: "#fff7f7", color: LIME, fontSize: 36, fontWeight: 700 }}>K</div>
           <div
             style={{
               display: "flex",
               fontSize: 31,
               fontWeight: 700,
               letterSpacing: 3.6,
-              color: "#eefaf4",
+              color: "#1b1112",
             }}
           >
             KEY BANK
@@ -129,7 +129,7 @@ export async function ogImageResponse(): Promise<ImageResponse> {
 
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ display: "flex", fontSize: 19, fontWeight: 500, letterSpacing: 6, color: GREEN }}>
-            MODERN DIGITAL BANKING
+            KEY BANK
           </div>
           <div
             style={{
@@ -140,10 +140,10 @@ export async function ogImageResponse(): Promise<ImageResponse> {
               fontWeight: 700,
               lineHeight: 1.1,
               letterSpacing: -1.6,
-              color: "#f4fbf7",
+              color: "#1b1112",
             }}
           >
-            Your money. Your pace. Your control.
+            A smarter way to manage your money.
           </div>
           <div
             style={{
@@ -153,7 +153,7 @@ export async function ogImageResponse(): Promise<ImageResponse> {
               fontSize: 26,
               fontWeight: 500,
               lineHeight: 1.5,
-              color: "#9fbcb2",
+              color: "#6c5557",
             }}
           >
             Send to any @handle, add funds with a deposit code, and see every payout and movement
@@ -175,7 +175,7 @@ export async function ogImageResponse(): Promise<ImageResponse> {
                 background: "rgba(255,255,255,0.05)",
                 fontSize: 21,
                 fontWeight: 500,
-                color: "#f5e7c5",
+                color: "#b9000b",
               }}
             >
               <div
