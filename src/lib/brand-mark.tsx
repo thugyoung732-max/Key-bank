@@ -3,16 +3,14 @@ import React from 'react';
 import { ImageResponse } from "next/og";
 
 /**
- * The INSTANT PAYMENT mark: three rising bars in the wallet's green → lime ramp,
- * matching the logo drawn inside the app. Pure geometry, so it stays crisp at
- * 16px and needs no font or bitmap asset to ship.
+ * The KEY BANK mark: a crisp key symbol representing secure access to money.
  */
 export const BRAND = {
-  ink: "#071814",
-  plate: "#12332b",
-  green: "#0f8a5f",
-  greenBright: "#16c78b",
-  lime: "#c8f24a",
+  ink: "#0b1d35",
+  plate: "#17385b",
+  green: "#168f9a",
+  greenBright: "#36d6cf",
+  lime: "#f5c76b",
 } as const;
 
 export function MarkIcon({ size }: { size: number }) {
