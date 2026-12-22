@@ -5,8 +5,7 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  /* INSTANT PAYMENT palette — deep ink green, sand surface, emerald accent,
-     one chartreuse highlight for "live/instant" signals. */
+  /* KEY BANK palette — midnight navy, cool teal, and warm gold accents. */
   --background: 44 24% 96%;
   --foreground: 168 42% 7%;
   --card: 0 0% 100%;
@@ -41,11 +40,11 @@
 
   /* Brand shorthands. --fm-sand follows the theme; --fm-ink stays dark by
      design because it is used for contrast panels in both themes. */
-  --fm-ink: #071814;
-  --fm-ink-soft: #0d2620;
-  --fm-green: #0f8a5f;
-  --fm-green-bright: #16c78b;
-  --fm-lime: #c8f24a;
+  --fm-ink: #0b1d35;
+  --fm-ink-soft: #132e4d;
+  --fm-green: #168f9a;
+  --fm-green-bright: #36d6cf;
+  --fm-lime: #f5c76b;
   --fm-sand: #f7f5f0;
   --fm-line: #e4e1d8;
 }
@@ -71,8 +70,8 @@
   --input: 168 14% 18%;
   --ring: 158 68% 44%;
 
-  --fm-sand: #0b1512;
-  --fm-line: #1d2b26;
+  --fm-sand: #0d1b2d;
+  --fm-line: #213249;
 }
 
 @theme inline {
@@ -159,7 +158,7 @@
     border: 1px solid rgba(255, 255, 255, 0.08);
   }
   .dark .fm-card-ink {
-    background: #06110e;
+    background: #071525;
     border-color: rgba(255, 255, 255, 0.12);
   }
 
