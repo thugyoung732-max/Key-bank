@@ -10,12 +10,11 @@ type BrandMarkProps = {
 };
 
 /**
- * INSTANT PAYMENT mark: a wallet notch cut into a rising bar, so the glyph
- * reads as both a card and a growth chart without leaning on a generic coin.
+ * KEY BANK mark: a clean key symbol representing secure access.
  */
 export function BrandMark({ className, showWord = true, tone = "ink" }: BrandMarkProps) {
   const text = tone === "ink" ? "text-foreground" : "text-white";
-  const plate = tone === "ink" ? "bg-fm-ink" : "bg-white/10";
+  const plate = tone === "ink" ? "bg-[#0b1d35]" : "bg-white/10";
 
   return (
     <span className={cn("inline-flex items-center gap-2.5", className)}>
@@ -26,14 +25,8 @@ export function BrandMark({ className, showWord = true, tone = "ink" }: BrandMar
         )}
       >
         <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" aria-hidden>
-          <path
-            d="M4 17.5V9.2C4 7.4 5.4 6 7.2 6h9.6C18.6 6 20 7.4 20 9.2v6.3"
-            stroke="#16c78b"
-            strokeWidth="1.9"
-            strokeLinecap="round"
-          />
-          <path d="M4 17.5h9.4" stroke="#c8f24a" strokeWidth="1.9" strokeLinecap="round" />
-          <circle cx="17.4" cy="17.5" r="2.6" fill="#c8f24a" />
+          <circle cx="7.5" cy="9" r="4.2" stroke="#36d6cf" strokeWidth="2"/>
+          <path d="M11 12l8 8m-3-3 2-2m-5-1 2-2" stroke="#f5c76b" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
         </svg>
       </span>
       {showWord ? (
@@ -43,7 +36,7 @@ export function BrandMark({ className, showWord = true, tone = "ink" }: BrandMar
             text,
           )}
         >
-          Instant Payment
+          Key Bank
         </span>
       ) : null}
     </span>
