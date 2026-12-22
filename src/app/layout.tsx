@@ -66,7 +66,7 @@ function appOrigin(): string {
  */
 export function generateMetadata(): Metadata {
   const origin = appOrigin();
-  const cardImage = `${origin}/key-bank-social.svg`;
+  const cardImage = `${origin}/api/og`;
 
   return {
     metadataBase: new URL(origin),
