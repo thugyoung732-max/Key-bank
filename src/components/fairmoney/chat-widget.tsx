@@ -52,7 +52,7 @@ export function ChatWidget({
       script.id = id;
       script.async = true;
       script.src = src;
-      script.setAttribute("data-instant-payment-chat", provider);
+      script.setAttribute("data-key-bank-chat", provider);
       document.body.appendChild(script);
     }
 
