@@ -410,7 +410,7 @@ export default async function LandingPage() {
             </Link>
           </div>
           <p className="mt-6 max-w-3xl text-[11.5px] leading-relaxed text-muted-foreground/80">
-            INSTANT PAYMENT gives you one account for peer-to-peer transfers, code-funded deposits
+            KEY BANK gives you one account for peer-to-peer transfers, code-funded deposits
             and payout requests, with a transaction record for every movement.
           </p>
         </div>
