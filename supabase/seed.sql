@@ -1,5 +1,5 @@
 -- ===========================================================================
--- INSTANT PAYMENT · demo data (optional)
+-- KEY BANK · demo data (optional)
 -- ---------------------------------------------------------------------------
 -- Run AFTER supabase/schema.sql, once, in the Supabase SQL editor.
 --
@@ -30,13 +30,13 @@ declare
 begin
   for v_account in
     select * from (values
-      ('ada',        'ada@instantpayment.app', 'Ada Okafor',          250000::bigint, true),
-      ('adaeze',     'adaeze@demo.fairmoney',  'Adaeze Okonkwo',      412550::bigint, false),
-      ('tunde_b',    'tunde_b@demo.fairmoney', 'Tunde Bakare',         96400::bigint, false),
-      ('mira',       'mira@demo.fairmoney',    'Mira Castellanos',   1275000::bigint, false),
-      ('satoshi_fan','satoshi_fan@demo.fairmoney','Kenji Watanabe',    78900::bigint, false),
-      ('zoe',        'zoe@demo.fairmoney',     'Zoe Lindqvist',       305000::bigint, false),
-      ('peter_o',    'peter_o@demo.fairmoney', 'Peter Oyelaran',       24500::bigint, false)
+      ('ada',        'ada@keybank.app', 'Ada Okafor',          250000::bigint, true),
+      ('adaeze',     'adaeze@demo.keybank.app',  'Adaeze Okonkwo',      412550::bigint, false),
+      ('tunde_b',    'tunde_b@demo.keybank.app', 'Tunde Bakare',         96400::bigint, false),
+      ('mira',       'mira@demo.keybank.app',    'Mira Castellanos',   1275000::bigint, false),
+      ('satoshi_fan','satoshi_fan@demo.keybank.app','Kenji Watanabe',    78900::bigint, false),
+      ('zoe',        'zoe@demo.keybank.app',     'Zoe Lindqvist',       305000::bigint, false),
+      ('peter_o',    'peter_o@demo.keybank.app', 'Peter Oyelaran',       24500::bigint, false)
     ) as t (username, email, display_name, balance_cents, is_admin)
   loop
     -- Already provisioned? Leave the account (and its balance) untouched.
