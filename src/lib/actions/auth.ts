@@ -84,7 +84,7 @@ function friendlyAuthError(message: string): string {
   const text = message.toLowerCase();
 
   if (text.includes("already registered") || text.includes("already exists")) {
-    return "That email already has an INSTANT PAYMENT account.";
+    return "That email already has an KEY BANK account.";
   }
   if (text.includes("invalid login credentials")) return GENERIC_CREDENTIALS;
   if (text.includes("email not confirmed")) return "Confirm your email address, then sign in.";
