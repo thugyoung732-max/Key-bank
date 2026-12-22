@@ -1,7 +1,7 @@
 /**
  * Money helpers. All values are integer cents to avoid floating point drift.
  *
- * Fairmoney is a simulation: these amounts are synthetic bookkeeping values
+ * Key Bank is a simulation: these amounts are synthetic bookkeeping values
  * backed by internal sandbox codes and admin adjustments. Nothing here is
  * redeemable and no external financial rail is involved.
  */
