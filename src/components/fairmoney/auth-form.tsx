@@ -40,7 +40,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
       return;
     }
 
-    router.replace(result.redirectTo ?? "/app");
+    window.location.assign(result.redirectTo ?? "/app");
   }
 
   return (
