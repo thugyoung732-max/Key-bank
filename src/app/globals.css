@@ -12,22 +12,22 @@
   --card-foreground: 168 42% 7%;
   --popover: 0 0% 100%;
   --popover-foreground: 168 42% 7%;
-  --primary: 356 91% 46%;
+  --primary: 356 72% 43%;
   --primary-foreground: 0 0% 100%;
   --secondary: 0 0% 95%;
   --secondary-foreground: 0 0% 15%;
   --muted: 0 0% 96%;
   --muted-foreground: 0 0% 42%;
-  --accent: 356 100% 96%;
+  --accent: 356 65% 97%;
   --accent-foreground: 0 0% 15%;
   --destructive: 356 68% 48%;
   --destructive-foreground: 0 0% 100%;
   --border: 0 0% 88%;
   --input: 0 0% 88%;
-  --ring: 356 91% 46%;
+  --ring: 356 72% 43%;
   --radius: 0.9rem;
 
-  --chart-1: 356 91% 46%;
+  --chart-1: 356 72% 43%;
   --chart-2: 42 72% 58%;
   --chart-3: 198 68% 42%;
   --chart-4: 32 84% 55%;
@@ -40,13 +40,13 @@
 
   /* Brand shorthands. --fm-sand follows the theme; --fm-ink stays dark by
      design because it is used for contrast panels in both themes. */
-  --fm-ink: #b9000b;
-  --fm-ink-soft: #d0000d;
-  --fm-green: #e30613;
-  --fm-green-bright: #f21b28;
-  --fm-lime: #e30613;
-  --fm-sand: #fff7f7;
-  --fm-line: #f1d5d7;
+  --fm-ink: #7f1d1d;
+  --fm-ink-soft: #b4232c;
+  --fm-green: #c62828;
+  --fm-green-bright: #df3944;
+  --fm-lime: #fdebec;
+  --fm-sand: #fffafa;
+  --fm-line: #f1dfe0;
 }
 
 .dark {
@@ -56,22 +56,22 @@
   --card-foreground: 216 25% 96%;
   --popover: 220 38% 11%;
   --popover-foreground: 216 25% 96%;
-  --primary: 356 91% 54%;
+  --primary: 356 72% 52%;
   --primary-foreground: 220 45% 7%;
   --secondary: 220 25% 17%;
   --secondary-foreground: 216 25% 96%;
   --muted: 220 25% 16%;
   --muted-foreground: 216 12% 68%;
-  --accent: 356 45% 19%;
+  --accent: 356 38% 18%;
   --accent-foreground: 42 75% 82%;
   --destructive: 356 62% 46%;
   --destructive-foreground: 0 0% 100%;
   --border: 356 22% 25%;
   --input: 356 22% 25%;
-  --ring: 356 91% 54%;
+  --ring: 356 72% 52%;
 
-  --fm-sand: #25090b;
-  --fm-line: #4a2024;
+  --fm-sand: #1f1113;
+  --fm-line: #482b2e;
 }
 
 @theme inline {
@@ -149,7 +149,7 @@
     background: hsl(var(--card));
     border: 1px solid hsl(var(--border));
     border-radius: 28px;
-    box-shadow: 0 22px 48px -42px rgba(7, 24, 20, 0.65);
+    box-shadow: 0 22px 48px -42px rgba(24, 16, 17, 0.10);
   }
 
   /* Contrast panel: deliberately dark in every theme. */
@@ -230,7 +230,7 @@
     color: #ffffff;
   }
   .fm-btn-primary:not(:disabled):hover {
-    box-shadow: 0 20px 38px -22px rgba(7, 24, 20, 0.85);
+    box-shadow: 0 20px 38px -22px rgba(24, 16, 17, 0.18);
   }
   .dark .fm-btn-primary {
     background: hsl(var(--primary));
@@ -379,15 +379,15 @@
   /* Soft ambient light behind the app shell and hero. */
   .fm-ambient {
     background-image:
-      radial-gradient(60% 45% at 12% 8%, rgba(22, 199, 139, 0.22), transparent 70%),
-      radial-gradient(50% 40% at 92% 4%, rgba(200, 242, 74, 0.16), transparent 72%),
-      radial-gradient(70% 60% at 50% 108%, rgba(15, 138, 95, 0.18), transparent 70%);
+      radial-gradient(60% 45% at 12% 8%, rgba(198, 40, 40, 0.08), transparent 70%),
+      radial-gradient(50% 40% at 92% 4%, rgba(244, 180, 180, 0.12), transparent 72%),
+      radial-gradient(70% 60% at 50% 108%, rgba(127, 29, 29, 0.06), transparent 70%);
   }
   .dark .fm-ambient {
     background-image:
-      radial-gradient(60% 45% at 12% 8%, rgba(22, 199, 139, 0.14), transparent 70%),
-      radial-gradient(50% 40% at 92% 4%, rgba(200, 242, 74, 0.07), transparent 72%),
-      radial-gradient(70% 60% at 50% 108%, rgba(15, 138, 95, 0.16), transparent 70%);
+      radial-gradient(60% 45% at 12% 8%, rgba(198, 40, 40, 0.12), transparent 70%),
+      radial-gradient(50% 40% at 92% 4%, rgba(244, 180, 180, 0.05), transparent 72%),
+      radial-gradient(70% 60% at 50% 108%, rgba(127, 29, 29, 0.10), transparent 70%);
   }
 
   .fm-grain {
