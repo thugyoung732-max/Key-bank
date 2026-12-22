@@ -157,7 +157,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
       <p className="text-center text-[13.5px] text-muted-foreground">
         {mode === "login" ? (
           <>
-            New to INSTANT PAYMENT?{" "}
+            New to KEY BANK?{" "}
             <Link href="/signup" className="font-semibold text-primary hover:underline">
               Create an account
             </Link>
@@ -176,7 +176,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
         <p className="fm-notice border border-border bg-white/70 text-muted-foreground">
           Your account opens at{" "}
           <span className="fm-numeric font-semibold text-foreground">$0.00</span>. Add funds with a
-          deposit code issued for your account, or receive a transfer from another INSTANT PAYMENT
+          deposit code issued for your account, or receive a transfer from another KEY BANK
           handle.
         </p>
       ) : null}
