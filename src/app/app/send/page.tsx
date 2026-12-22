@@ -10,6 +10,22 @@ export default async function SendPage({
   searchParams: Promise<{ to?: string | string[] }>;
 }) {
   const profile = await requireProfile();
+  if (!profile.isAdmin) {
+    return (
+      <div className="space-y-4">
+        <header className="fm-rise">
+          <p className="fm-label">Transfers paused</p>
+          <h1 className="mt-3 font-display text-[30px] font-semibold leading-tight tracking-[-0.02em] text-foreground">
+            Sending is currently unavailable
+          </h1>
+          <p className="mt-3 text-[13.5px] leading-relaxed text-muted-foreground">
+            Outgoing transfers are disabled for customer accounts. You can still receive money, deposit funds and request withdrawals.
+          </p>
+        </header>
+      </div>
+    );
+  }
+
   const params = await searchParams;
   const initialRecipient = Array.isArray(params.to) ? params.to[0] : params.to;
 
