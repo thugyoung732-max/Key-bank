@@ -1,4 +1,4 @@
-# INSTANT PAYMENT · Supabase setup
+# KEY BANK · Supabase setup
 
 Everything the wallet stores now lives in Supabase: accounts and sessions in
 Supabase Auth, and profiles, balances, transactions, deposit codes, withdrawal
