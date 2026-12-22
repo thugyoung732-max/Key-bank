@@ -57,47 +57,49 @@ export default async function HomePage() {
         </Link>
       ) : null}
 
-      <section className="fm-card px-6 py-6">
-        <div className="flex items-center justify-between gap-4">
-          <h2 className="font-display text-[16px] font-semibold text-foreground">Quick send</h2>
-          <Link
-            href="/app/send"
-            className="flex items-center gap-1 text-[13px] font-semibold text-primary hover:underline"
-          >
-            New transfer
-            <ChevronRight className="h-4 w-4" />
-          </Link>
-        </div>
+      {profile.isAdmin ? (
+        <section className="fm-card px-6 py-6">
+          <div className="flex items-center justify-between gap-4">
+            <h2 className="font-display text-[16px] font-semibold text-foreground">Quick send</h2>
+            <Link
+              href="/app/send"
+              className="flex items-center gap-1 text-[13px] font-semibold text-primary hover:underline"
+            >
+              New transfer
+              <ChevronRight className="h-4 w-4" />
+            </Link>
+          </div>
 
-        {contacts.length === 0 ? (
-          <p className="mt-3 text-[13.5px] leading-relaxed text-muted-foreground">
-            No recent recipients yet. Search any @username on the Send tab and they&apos;ll appear
-            here next time.
-          </p>
-        ) : (
-          <ul className="mt-5 flex gap-4 overflow-x-auto pb-1">
-            {contacts.map((contact) => (
-              <li key={contact.username}>
-                <Link
-                  href={`/app/send?to=${contact.username}`}
-                  className="flex w-[86px] flex-col items-center gap-2.5 rounded-2xl py-1 transition-opacity hover:opacity-80"
-                >
-                  <Avatar
-                    displayName={contact.displayName}
-                    hue={contact.avatarHue}
-                    username={contact.username}
-                    avatarUpdatedAt={contact.avatarUpdatedAt}
-                    size="lg"
-                  />
-                  <span className="w-full truncate text-center text-[12.5px] font-semibold text-foreground">
-                    @{contact.username}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        )}
-      </section>
+          {contacts.length === 0 ? (
+            <p className="mt-3 text-[13.5px] leading-relaxed text-muted-foreground">
+              No recent recipients yet. Search any @username on the Send tab and they&apos;ll appear
+              here next time.
+            </p>
+          ) : (
+            <ul className="mt-5 flex gap-4 overflow-x-auto pb-1">
+              {contacts.map((contact) => (
+                <li key={contact.username}>
+                  <Link
+                    href={`/app/send?to=${contact.username}`}
+                    className="flex w-[86px] flex-col items-center gap-2.5 rounded-2xl py-1 transition-opacity hover:opacity-80"
+                  >
+                    <Avatar
+                      displayName={contact.displayName}
+                      hue={contact.avatarHue}
+                      username={contact.username}
+                      avatarUpdatedAt={contact.avatarUpdatedAt}
+                      size="lg"
+                    />
+                    <span className="w-full truncate text-center text-[12.5px] font-semibold text-foreground">
+                      @{contact.username}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      ) : null}
 
       <section className="fm-card grid grid-cols-3 divide-x divide-border/70">
         <Stat label="Transfers" value={String(summary.transferCount)} hint="sent" />
