@@ -30,8 +30,8 @@ const jetbrainsMono = JetBrains_Mono({
 
 const TAGLINE = "KEY BANK — a smarter way to manage your money";
 const DESCRIPTION =
-  "KEY BANK is a digital wallet: send money to any @handle, add funds with a deposit code, request payouts with a clearly stated flat fee, and track every movement in one ledger.";
-const ALT_TEXT = "KEY BANK — a digital wallet with one ledger for every movement";
+  "KEY BANK is a digital wallet for sending, receiving, depositing and tracking money with clear records and secure account access.";
+const ALT_TEXT = "KEY BANK — modern digital banking";
 
 /**
  * Absolute origin behind the icon and link-preview images.
