@@ -8,7 +8,7 @@ import { ImageResponse } from "next/og";
 import { BRAND } from "@/lib/brand-mark";
 
 export const OG_SIZE = { width: 1200, height: 630 };
-export const OG_ALT = "INSTANT PAYMENT — a digital wallet with one ledger for every movement";
+export const OG_ALT = "KEY BANK — a digital wallet with one ledger for every movement";
 
 const INK = BRAND.ink;
 const GREEN = BRAND.greenBright;
@@ -78,7 +78,7 @@ async function brandFonts(): Promise<BrandFont[] | undefined> {
 const PROOF_POINTS = ["Send to any @handle", "Deposit codes", "Flat payout fee, never deducted"];
 
 /**
- * The card shown when an INSTANT PAYMENT link is shared, served from its own
+ * The card shown when an KEY BANK link is shared, served from its own
  * route (rather than the metadata file convention) so the absolute URL in the
  * page head is fully under our control.
  */
@@ -127,7 +127,7 @@ export async function ogImageResponse(): Promise<ImageResponse> {
               color: "#eefaf4",
             }}
           >
-            INSTANT PAYMENT
+            KEY BANK
           </div>
         </div>
 
