@@ -24,7 +24,7 @@ export const usernameSchema = z
 
 /**
  * Handles held back for the platform itself. Registration and renaming both
- * refuse them, so no customer account can present itself as INSTANT PAYMENT.
+ * refuse them, so no customer account can present itself as KEY BANK.
  */
 const RESERVED_HANDLES = new Set([
   "admin",
@@ -43,7 +43,7 @@ const RESERVED_HANDLES = new Set([
   "billing",
   "payments",
   "wallet",
-  "instantpayment",
+  "keybank",
   "instant_payment",
   "instantpay",
   "fairmoney",
